@@ -1,9 +1,13 @@
 # Informe de testing · Problema 1 (Paso 3)
 
 **Problema 1:** coste de la estancia en un aparcamiento
+
 **Pareja 3 (Paso 3):** Alejandro Gálvez García-Calvo y Roberto Diezma Bravo
+
 **Diseño de casos (Paso 2):** Pareja 2 – Lucas Cano Jiménez y David Utrilla Ortega · `ISO2-2026-GrupoB2.03-Testing-P1.pdf`
+
 **Código probado (Paso 1):** Pareja 1 – Carlos Martínez Cerro y Ana María Gamarra Muñoz · rama `develop`
+
 **Rama de las pruebas:** `hotfix`
 
 ## Clases de prueba
