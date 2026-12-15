@@ -1,0 +1,1 @@
+Enlace al pdf con los casos de prueba del programa correspondiente al paso 2 del trabajo teórico:[ISO2-2026-GrupoB2.03-Testing-P1.pdf](https://github.com/user-attachments/files/36391523/ISO2-2026-GrupoB2.03-Testing-P1.pdf)
